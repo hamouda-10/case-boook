@@ -1,0 +1,8 @@
+{
+  "name": "دفتر القضايا",
+  "description": "دفتر قضايا تفاعلي ثلاثي الأبعاد للمحققة مارا كويل — استكشف الأدلة والمخططات واكشف القرائن الخفية بالعدسة المكبّرة بخط الرقعة العربي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
